@@ -1,0 +1,59 @@
+BUDGETFORGE V9 | INSTALLABLE PERSONAL EDITION + LOCAL SHARED EDITION
+=================================================================
+
+CHOOSE YOUR EDITION
+Personal: offline purchasing plans, local catalogs and policies, guided
+setup, theme controls and a Progressive Web App (PWA) installation option.
+Shared: V8 authenticated database and administrator publishing, with V9's
+new interface. Not an offline-installable authenticated workspace.
+
+EASIEST: Open the separate BudgetForge_V9.html download in a normal browser.
+No installation needed. This HTML file has the planning tools, but is not
+itself an installable PWA. Browser file storage behavior varies; export backups.
+
+INSTALL PERSONAL EDITION ON A COMPUTER
+1. Extract the ZIP completely. Install Python 3 if you do not already have it.
+2. In the personal folder double-click Start_Personal.bat on Windows, or run
+   python3 start_personal.py on macOS/Linux. A browser opens localhost:8766.
+3. In Chrome/Edge, use Install app or Add to home screen when available.
+   Leave the server running until the first page and offline app files load.
+4. To use offline, first visit the hosted application online; check that the
+   status says Offline app files ready. Installation/reload has not been
+   verified end-to-end in this build. Internet is needed for retailer requests.
+
+INSTALL PERSONAL EDITION ON A PHONE
+The localhost address works only on the computer running it. To install on a
+phone, an administrator must deploy the personal folder's index.html, sw.js,
+manifest.webmanifest and two icon PNGs together on an HTTPS static website
+under a dedicated origin or path. Do not upload secrets, database files or the
+shared folder. A static site has no shared catalog/account service. Open the
+HTTPS link on the phone. Android Chrome: browser menu > Install app or Add to
+Home screen if offered. iPhone Safari: Share > Add to Home Screen. Browser and
+OS support vary. The phone version has not been device-tested.
+
+UPGRADE FROM EARLIER VERSIONS
+Export your existing saved catalogs, research library and policy files before
+switching locations or browser origins. Import these files in V9. Existing
+local storage keys are retained but different browser origins/file paths may
+not share their data. Do not assume automatic migration. The PWA caches only
+public app files; the browser's local storage holds personal saved lists and
+settings, subject to browser limits and clearing. Download backups regularly.
+
+SHARED EDITION
+Use the shared folder and read its START_HERE.txt for account and database
+setup. The personal and shared editions are deliberately separate to prevent
+caching authenticated pages or private API responses in the service worker.
+Use catalog file exports to move data between editions. Keep the local shared
+service on loopback; it is not ready for public network exposure.
+
+TESTING AND LIMITATIONS
+Chromium 390px interface: no horizontal page overflow; theme switching,
+finish/reopen guide, demo prompt, and $158.92 optimization passed. No page
+JavaScript errors detected in that test. Service worker syntax and shared
+Python server compilation passed. Browser policy blocked localhost navigation,
+so PWA registration, actual install, offline reload, settings persistence and
+hosted shared-interface behavior are not verified in V9. The application has
+not been tested on a physical phone. Live provider data still requires a key;
+no live integration testing, scheduled refresh or full AI model added. Budget
+limit remains $2,000. Catalog limits and policies inherited from V8. Sample
+prices are estimates; plans are not receipts or proof of payment.
